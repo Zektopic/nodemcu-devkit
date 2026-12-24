@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "nodemcu-devkit")(type "KiCad")(uri "${KIPRJMOD}/nodemcu-devkit.pretty")(options "")(descr "1x15 header without an outline, so the pin names stay readable"))
+)
